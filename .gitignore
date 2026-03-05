@@ -1,0 +1,23 @@
+# dataset
+face_dataset/
+ground_truth/
+dataset/
+
+# model checkpoints
+*.pt
+*.pth
+*.ckpt
+
+# generated images
+*.png
+*.jpg
+
+# submission zip
+*.zip
+
+# cache
+__pycache__/
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
