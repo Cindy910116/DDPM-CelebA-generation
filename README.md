@@ -2,6 +2,8 @@
 
 Denoising Diffusion Probabilistic Model (DDPM) for face image generation using the CelebA dataset.
 
+<img src="images/CelebA.png" width="600">
+
 This project was originally developed as part of  
 **NYCU Deep Learning HW2**.
 
